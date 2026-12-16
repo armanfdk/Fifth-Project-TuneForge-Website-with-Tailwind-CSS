@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: rgba(10, 33, 78);
+  --color-primary-golden: rgba(204, 153, 0);
+  --color-primary-slate: rgba(45, 45, 45);
+  /* --color-accent: rgba(227, 113, 107, 1);
+  --color-text: rgba(255, 255, 255, 1); */
+
+  --text-header: 50px;
+  --spacing-big: 200px;
+  --shadow-top: 0px 50px 50px 30px #556324;
+  --animate-jadid: spinRev 1s linear infinite;
+
+}
+
+@layer components {
+  .before {
+    @apply before:absolute before:content-[''];
+  }
+
+  .myafter {
+    @apply after:absolute after:content-[''];
+  }
+
+  .nav.open {
+    @apply scale-y-100! origin-top! ;
+  }
+
+  .hamburger.close {
+    div:first-child {
+      @apply rotate-45 translate-y-2;
+    }
+
+    div:nth-child(2) {
+      @apply opacity-0;
+    }
+
+    div:last-child {
+      @apply -rotate-45 -translate-y-2;
+    }
+  }
+
+  .gooli {
+    @apply after:absolute after:content-[''] after:transition after:h-2 after:w-3 after:rounded after:bg-primary-blue after:bottom-1/4 after:-right-6 after:animate-spin before:absolute before:content-[''] before:transition before:h-2 before:w-3 before:rounded before:bg-primary-blue before:bottom-2/4 before:-right-6 before:animate-jadid after:opacity-0 before:opacity-0 hover:after:opacity-100 hover:before:opacity-100 sm:before:bg-primary-golden sm:after:bg-primary-golden sm:before:left-0 sm:before:-bottom-2 sm:after:right-0 sm:after:-bottom-2
+  }
+
+  .linkInGooli {
+    @apply text-lg transition-colors hover:text-primary-blue text-white sm:hover:text-primary-golden lg:text-2xl
+  }
+}
+
+@layer base {
+  body {
+    font-family: 'Barlow Condensed', sans-serif;
+  }
+
+  img {
+    @apply object-cover;
+  }
+
+
+
+}
+
+@layer utilities {
+  
+}
+
+@keyframes spinRev {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+
+  }
+}

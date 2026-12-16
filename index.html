@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="img/svg" href="src/images/music.svg">
+    <link rel="stylesheet" href="src/css/output.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>TuneForge</title>
+</head>
+
+<body
+    class="2xl:container 2xl:mx-auto 2xl:bg-primary-blue selection:bg-primary-blue selection:text-primary-golden text-white">
+    <header class="p-4 sm:p-8 md:p-12 lg:p-16 h-screen grid gap-y-6 sm:grid-rows-[min-content_1fr]"
+        style='background: linear-gradient(to top,rgba(10, 33, 78, 0.9),rgba(10,33,78,0.4)90%),url(src/images/showcase.jpg ); background-position: center; background-size:cover;'>
+        <nav class="flex justify-between">
+            <a class="text-primary-golden relative myafter after:h-0.5 after:w-1/4 after:bg-primary-blue after:bottom-2.5 self-start after:left-2/4 after:-translate-x-2/4 after:-rotate-45 after:rounded"
+                href="#">TuneForge</a>
+            <ul
+                class="nav fixed top-0 left-0 h-screen w-screen bg-primary-golden flex flex-col gap-5 justify-center items-center scale-y-0 transition-transform duration-100 ease-in-out origin-bottom sm:static sm:flex-row sm:bg-transparent sm:w-auto sm:h-auto sm:scale-y-100 z-50">
+                <li class="gooli relative"><a class="linkInGooli" href="#">Home</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">About</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">Discography</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">Band</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">Tours</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">Gallery</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">News</a></li>
+                <li class="gooli relative"><a class="linkInGooli" href="#">Contact</a></li>
+            </ul>
+            <div
+                class="hamburger z-50 fixed w-8 top-5 right-4 flex flex-col gap-y-1.5 justify-center items-center cursor-pointer sm:hidden">
+                <div class="h-0.5 w-full bg-white transition-transform rounded"></div>
+                <div class="h-0.5 w-full bg-white transition-opacity rounded"></div>
+                <div class="h-0.5 w-full bg-white transition-transform rounded"></div>
+            </div>
+        </nav>
+        <section
+            class="space-y-5 sm:place-self-center text-center md:relative md:before:content-[''] md before:absolute md:before:-top-28 md:before:left-2/4 md:before:-translate-x-2/4 md:before:size-96 md:before:bg-primary-blue/50 md:before:rounded-full md:before:border-8 md:before:border-primary-golden/50 md:before:blur-sm ">
+            <h class="text-5xl md:text-7xl">Welcome to TuneForge</h>
+            <p class="text-lg font-semibold md:text-2xl md:font-medium *:text-primary-golden">The official hub of
+                <span>TuneForge</span> where the beats are <span>fresh</span>, the vibe is
+                <span>electric</span>, and the <span>music</span> never stops.
+            </p>
+        </section>
+    </header>
+
+
+    <main>
+        <!-- ----------------------------------------latest album---------------------------------- -->
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10">
+            <div class="flex flex-col items-center gap-y-6">
+                <h2
+                    class="text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                    Latest Album</h2>
+                <div class="flex flex-col gap-y-4 justify-center ">
+                    <div>
+                        <p class="text-xl text-center">
+                            <span
+                                class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-3/4 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Label</span>
+                            <span class="border-b-2 border-dotted">Reload</span>
+                        </p>
+                        <p class="text-xl text-center">
+                            <span
+                                class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-3/4 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Released</span>
+                            <span class="border-b-2 border-dotted">August 2027</span>
+                        </p>
+                        <p class="text-xl text-center">
+                            <span
+                                class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-3/4 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Genre</span>
+                            <span class="border-b-2 border-dotted">Rock/Metal</span>
+                        </p>
+                        <p class="text-xl text-center">
+                            <span
+                                class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-3/4 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Styles</span>
+                            <span class="border-b-2 border-dotted">Revival</span>
+                        </p>
+                    </div>
+                    <ul
+                        class="flex gap-x-2 *:bg-primary-slate/60 *:border *:border-white/60 *:p-2 *:flex *:justify-center *:items-center *:size-6 *:text-xs *:transition-colors *:hover:bg-primary-golden/60 *:cursor-pointer">
+                        <li><a href="#"> <i class="fa-brands fa-apple"></i> </a></li>
+                        <li><a href="#"> <i class="fa-brands fa-google-play"></i> </a></li>
+                        <li><a href="#"> <i class="fa-brands fa-amazon"></i> </a></li>
+                        <li><a href="#"> <i class="fa-solid fa-cloud"></i> </a></li>
+                        <li><a href="#"> <i class="fa-brands fa-spotify"></i> </a></li>
+                        <li><a href="#"> <i class="fa-brands fa-youtube"></i> </a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border border-primary-golden grid grid-cols-[1fr]">
+                <figure>
+                    <img class="w-full" src="src/images/album.jpg" alt="album cover">
+                </figure>
+                <div
+                    class="divide-primary-golden divide-y *:p-4 md:*:px-6 *:flex *:justify-between *:items-center *:gap-x-2">
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Love Alive</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-download md:text-white"></i>Download</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Hope</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div class="flex gap-x-2 md:gap-x-4">
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-music md:text-white"></i>Lyrics</a>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-cart-shopping md:text-white"></i>Purchase</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Bounce Out</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-download md:text-white"></i>Download</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Headspace</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-download md:text-white"></i>Download</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Tomorrow</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div class="flex gap-x-2 md:gap-x-4">
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-music md:text-white"></i>Lyrics</a>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-cart-shopping md:text-white"></i>Purchase</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="grid grid-cols-[min-content_1fr] grid-rows-2 gap-x-2 md:gap-x-4">
+                            <i
+                                class="fa-solid fa-play text-[8px] col-start-1 col-end-2 row-start-1 row-end-3 pt-1.5 md:text-base md:pt-2 cursor-pointer"></i>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Falling Apart</h6>
+                            <h6 class="text-xs text-primary-golden md:text-xl">Reload</h6>
+                        </div>
+                        <div class="flex gap-x-2 md:gap-x-4">
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-download md:text-white"></i>Download</a>
+                            <a class="px-3 py-1 md:px-6 bg-primary-golden text-primary-blue text-xs md:text-lg flex items-center gap-x-2 md:gap-x-4 md:border-2 md:border-white"
+                                href="#"><i class="fa-solid fa-cart-shopping md:text-white"></i>Purchase</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ------------------------------------------------unique music----------------------------------------------- -->
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10"
+            style="background: linear-gradient(to top,rgba(10, 33, 78, 0.9),rgba(10,33,78,0.4)90%),url(src/images/upcoming-tour.jpg); background-position: center; background-size:cover">
+
+            <div class="flex flex-col gap-y-5">
+                <h2
+                    class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                    A different kind of music</h2>
+                <p class="text-center text-lg lg:text-2xl lg:w-2/4 lg:mx-auto">Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Impedit tempora nobis aliquam voluptates
+                    iusto assumenda excepturi itaque, commodi autem, blanditiis debitis repellendus quas placeat soluta
+                    atque cumque maxime vitae nihil.</p>
+            </div>
+
+            <div class="grid gap-5 *:p-4 *:border-2 *:text-center sm:grid-cols-2 md:grid-cols-3">
+                <div class="bg-primary-golden border-primary-blue text-primary-blue">
+                    <h6 class="text-lg font-bold mb-3">Where</h6>
+                    <p>890 Fifth Avenue, Manhattan</p>
+                    <p>New York City</p>
+                </div>
+                <div class="bg-primary-blue border-primary-golden text-primary-golden">
+                    <h6 class="text-lg font-bold mb-3">When</h6>
+                    <p>Friday to Sunday</p>
+                    <p>Aug 18 to 20, 2027</p>
+                </div>
+                <button class="bg-primary-blue border-white sm:col-span-2 md:col-auto md:self-center"> <i
+                        class="fa-solid fa-ticket mr-2"></i>Buy a Ticket</button>
+            </div>
+        </section>
+        <!-- ................................................discography............................................ -->
+
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10">
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                Discography</h2>
+
+            <div class="grid gap-6 sm:gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+                <div class="flex flex-col gap-y-5">
+                    <div>
+                        <h6 class="uppercase text-primary-golden font-bold text-xl">Reload</h6>
+                        <a class="space-x-1 group" href="#"><span>View Album</span><i
+                                class="fa-solid fa-chevron-right text-xs text-primary-golden transition-transform group-hover:translate-x-1"></i></a>
+                    </div>
+
+                    <figure>
+                        <img src="src/images/discography-1.jpg" alt="Reload cover">
+                    </figure>
+
+                    <ul
+                        class="flex gap-x-2 *:bg-primary-slate/60 *:border *:border-white/60 *:p-2 *:flex *:justify-center *:items-center *:size-6 *:text-xs *:transition-colors *:hover:text-primary-golden/60 *:cursor-pointer">
+                        <li><a href="#"></a><i class="fa-brands fa-apple"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-google-play"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-amazon"></i></li>
+                        <li><a href="#"></a><i class="fa-solid fa-cloud"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-spotify"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col gap-y-5">
+                    <div>
+                        <h6 class="uppercase text-primary-golden font-bold text-xl">Set me free</h6>
+                        <a class="space-x-1 group" href="#"><span>View Album</span><i
+                                class="fa-solid fa-chevron-right text-xs text-primary-golden transition-transform group-hover:translate-x-1"></i></a>
+                    </div>
+
+                    <figure>
+                        <img src="src/images/discography-2.jpg" alt="Reload cover">
+                    </figure>
+
+                    <ul
+                        class="flex gap-x-2 *:bg-primary-slate/60 *:border *:border-white/60 *:p-2 *:flex *:justify-center *:items-center *:size-6 *:text-xs *:transition-colors *:hover:text-primary-golden/60 *:cursor-pointer">
+                        <li><a href="#"></a><i class="fa-brands fa-apple"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-google-play"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-amazon"></i></li>
+                        <li><a href="#"></a><i class="fa-solid fa-cloud"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-spotify"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-y-5">
+                    <div>
+                        <h6 class="uppercase text-primary-golden font-bold text-xl">limitless</h6>
+                        <a class="space-x-1 group" href="#"><span>View Album</span><i
+                                class="fa-solid fa-chevron-right text-xs text-primary-golden transition-transform group-hover:translate-x-1"></i></a>
+                    </div>
+
+                    <figure>
+                        <img src="src/images/discography-3.jpg" alt="Reload cover">
+                    </figure>
+
+                    <ul
+                        class="flex gap-x-2 *:bg-primary-slate/60 *:border *:border-white/60 *:p-2 *:flex *:justify-center *:items-center *:size-6 *:text-xs *:transition-colors *:hover:text-primary-golden/60 *:cursor-pointer">
+                        <li><a href="#"></a><i class="fa-brands fa-apple"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-google-play"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-amazon"></i></li>
+                        <li><a href="#"></a><i class="fa-solid fa-cloud"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-spotify"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-y-5">
+                    <div>
+                        <h6 class="uppercase text-primary-golden font-bold text-xl">dawn</h6>
+                        <a class="space-x-1 group" href="#"><span>View Album</span><i
+                                class="fa-solid fa-chevron-right text-xs text-primary-golden transition-transform group-hover:translate-x-1"></i></a>
+                    </div>
+
+                    <figure>
+                        <img src="src/images/discography-4.jpg" alt="Reload cover">
+                    </figure>
+
+                    <ul
+                        class="flex gap-x-2 *:bg-primary-slate/60 *:border *:border-white/60 *:p-2 *:flex *:justify-center *:items-center *:size-6 *:text-xs *:transition-colors *:hover:text-primary-golden/60 *:cursor-pointer">
+                        <li><a href="#"></a><i class="fa-brands fa-apple"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-google-play"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-amazon"></i></li>
+                        <li><a href="#"></a><i class="fa-solid fa-cloud"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-spotify"></i></li>
+                        <li><a href="#"></a><i class="fa-brands fa-youtube"></i></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ................................................countdown............................................ -->
+
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10"
+            style="background: linear-gradient(to top,rgba(10, 33, 78, 0.9),rgba(10,33,78,0.4)90%),url(src/images/countdown.jpg); background-position: center; background-size:cover">
+
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                Upcoming Tour</h2>
+            <p class="text-center text-lg lg:text-2xl">Friday to Sunday Aug 18 to 20, 2027</p>
+
+        </section>
+        <!-- ................................................Band Members............................................ -->
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10">
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                Band Members</h2>
+            <div class="grid gap-6 sm:gap-8 sm:grid-cols-3">
+                <div class="space-y-5 bg-primary-golden pl-4 pb-4">
+                    <figure><img src="src/images/members-1.jpg" alt="Member 1"></figure>
+                    <div>
+                        <h6 class="font-bold text-xl uppercase text-primary-slate">Joe Jade</h6>
+                        <p class="text-lg">Lead Vocalist</p>
+                    </div>
+                </div>
+                <div class="space-y-5 bg-primary-golden pl-4 pb-4">
+                    <figure><img src="src/images/members-2.jpg" alt="Member 2"></figure>
+                    <div>
+                        <h6 class="font-bold text-xl uppercase text-primary-slate">John Smith</h6>
+                        <p class="text-lg">Lead Guitarist</p>
+                    </div>
+                </div>
+                <div class="space-y-5 bg-primary-golden pl-4 pb-4">
+                    <figure><img src="src/images/members-3.jpg" alt="Member 3"></figure>
+                    <div>
+                        <h6 class="font-bold text-xl uppercase text-primary-slate">Jeremy James</h6>
+                        <p class="text-lg">Lead Drummer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ................................................upcoming tour............................................ -->
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10">
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                Upcoming Tour</h2>
+
+            <figure class="space-y-4">
+                <img class="w-full" src="src/images/tours-list.jpg" alt="American Tour">
+                <figcaption class="text-lg text-center text-primary-golden">The American Tour</figcaption>
+            </figure>
+
+            <div class="space-y-6">
+
+                <div
+                    class="border border-primary-golden divide-y divide-primary-golden *:p-4 *:sm:px-6 *:flex *:justify-between">
+
+                    <div>
+                        <p class="font-bold md:text-xl">21 Dec</p>
+                        <div>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Melbourne, AU</h6>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Red Laver Arena</h6>
+                        </div>
+                        <div class="flex flex-col gap-2 sm:flex-row-reverse sm:items-center">
+                            <a class="px-3 py-1 border-2 border-primary-golden text-xs md:text-lg md:px-6 flex items-center gap-x-2 md:gap-x-4 md:border-white"
+                                href="#"><i class="text-xs md:text-lg fa-solid fa-ticket"></i>VIP</a>
+                            <a class="px-3 py-1 bg-primary-golden text-xs md:text-lg  md:px-6 text-primary-blue flex items-center gap-x-2 md:gap-x-4 md:border-2  md:border-white"
+                                href="#"><i class="text-xs md:text-lg md:text-white fa-solid fa-ticket"></i>Buy
+                                Ticket</a>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold md:text-xl">10 Jan</p>
+                        <div>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Washington, DC,USA </h6>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Capital One Arena</h6>
+                        </div>
+                        <div class="flex flex-col gap-2 sm:flex-row-reverse sm:items-center">
+                            <a class="px-3 py-1 border-2 border-primary-golden text-xs md:text-lg md:px-6 flex items-center gap-x-2 md:gap-x-4 md:border-white"
+                                href="#"><i class="text-xs md:text-lg fa-solid fa-ticket"></i>VIP</a>
+                            <a class="px-3 py-1 bg-primary-golden text-xs md:text-lg  md:px-6 text-primary-blue flex items-center gap-x-2 md:gap-x-4 md:border-2  md:border-white"
+                                href="#"><i class="text-xs md:text-lg md:text-white fa-solid fa-ticket"></i>Buy
+                                Ticket</a>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold md:text-xl">24 May</p>
+                        <div>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Houstone,TX, USA</h6>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Arena Theatre</h6>
+                        </div>
+                        <div class="flex flex-col gap-2 sm:flex-row-reverse sm:items-center">
+                            <a class="px-3 py-1 border-2 border-primary-golden text-xs md:text-lg md:px-6 flex items-center gap-x-2 md:gap-x-4 md:border-white"
+                                href="#"><i class="text-xs md:text-lg fa-solid fa-ticket"></i>VIP</a>
+                            <a class="px-3 py-1 bg-primary-golden text-xs md:text-lg  md:px-6 text-primary-blue flex items-center gap-x-2 md:gap-x-4 md:border-2  md:border-white"
+                                href="#"><i class="text-xs md:text-lg md:text-white fa-solid fa-ticket"></i>Buy
+                                Ticket</a>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold md:text-xl">28 Oct</p>
+                        <div>
+                            <h6 class="text-xs md:text-xl text-primary-golden">Chicago,IL, USA</h6>
+                            <h6 class="text-xs md:text-xl text-primary-golden">United Center</h6>
+                        </div>
+                        <div class="flex flex-col gap-2 sm:flex-row-reverse sm:items-center">
+                            <a class="px-3 py-1 border-2 border-primary-golden text-xs md:text-lg md:px-6 flex items-center gap-x-2 md:gap-x-4 md:border-white"
+                                href="#"><i class="text-xs md:text-lg fa-solid fa-ticket"></i>VIP</a>
+                            <a class="px-3 py-1 bg-primary-golden text-xs md:text-lg  md:px-6 text-primary-blue flex items-center gap-x-2 md:gap-x-4 md:border-2  md:border-white"
+                                href="#"><i class="text-xs md:text-lg md:text-white fa-solid fa-ticket"></i>Buy
+                                Ticket</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div
+                    class="flex flex-col gap-y-5 border border-primary-golden lg:w-2/4 lg:mx-auto lg:border-4 lg:border-white lg:border-dashed p-4 lg:p-8">
+                    <h3 class="uppercase text-lg text-center sm:font-semibold sm:text-2xl">Subscribe for free downloads
+                        <br> and band news updates
+                    </h3>
+                    <form class="flex flex-col md:flex-row md:items-center gap-4">
+                        <input class="bg-primary-golden outline-none p-3 placeholder:text-white/60 sm:grow" type="email"
+                            placeholder="Email Address">
+                        <input class="border border-primary-golden p-2 sm:px-6" type="submit" value="Subscribe">
+                    </form>
+                </div>
+            </div>
+
+
+
+        </section>
+        <!-- ................................................Pre-sale............................................ -->
+
+        <section class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10"
+            style="background: linear-gradient(to top,rgba(10, 33, 78, 0.9),rgba(10,33,78,0.4)90%),url(src/images/pre-sale.jpg); background-position: center; background-size:cover">
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                pre-sale - upcoming tour</h2>
+            <div class="space-y-2">
+                <p class="text-xl text-center">
+                    <span
+                        class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-4/5 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Pre-Sale
+                        Tour 1 :</span>
+                    <span class="border-b-2 border-dashed">07/2 - 09/2</span>
+                </p>
+                <p class="text-xl text-center">
+                    <span
+                        class="uppercase pr-6 relative after:absolute after:content-[''] after:h-2 after:w-4/5 after:bg-primary-golden/60 after:bottom-0.5 after:left-0 z-1 after:z-[-1] px-1">Pre-Sale
+                        Tour 2 :</span>
+                    <span class="border-b-2 border-dashed">14/2 - 16/2</span>
+                </p>
+                <p class="text-center">All Pre-Sales begin 12am local and end 6pm local Time</p>
+            </div>
+            <a class="uppercase border-2 border-primary-golden py-2 px-8 text-lg text-center self-center" href="#">Check
+                for more info</a>
+        </section>
+        <!-- ................................................gallery............................................ -->
+        <section class="py-4 sm:py-8 md:py-12 lg:py-16 bg-primary-blue flex flex-col gap-y-10">
+            <h2
+                class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+                Band Gallery</h2>
+            <div class="grid gap-4 sm:grid-cols-3 **:size-full">
+                <figure class="sm:col-start-1 sm:col-end-3 sm:row-start-1 sm:row-end-3">
+                    <img src="src/images/gallery-1.jpg" alt="band member">
+                </figure>
+                <figure>
+                    <img src="src/images/gallery-2.jpg" alt="band member">
+                </figure>
+                <figure class="sm:col-start-3 sm:col-end-4 sm:row-start-1 sm:row-end-3">
+                    <img src="src/images/gallery-3.jpg" alt="band member">
+                </figure>
+                <figure class="sm:col-start-1 sm:col-end-2 sm:row-start-3 sm:row-end-5">
+                    <img src="src/images/gallery-4.jpg" alt="band member">
+                </figure>
+                <figure class="sm:col-start-3 sm:col-end-4 sm:row-start-5 sm:row-end-7 ">
+                    <img src="src/images/gallery-5.jpg" alt="band member">
+                </figure>
+                <figure class="sm:col-start-2 sm:col-end-4 sm:row-start-3 sm:row-end-5 ">
+                    <img src="src/images/gallery-6.jpg" alt="band member">
+                </figure>
+                <figure class="sm:row-start-7 sm:row-end-9 sm:col-start-1 sm:col-end-4">
+                    <img src="src/images/gallery-7.jpg" alt="band member">
+                </figure>
+                <figure class="sm:row-start-6 sm:row-end-7 sm:col-start-1 sm:col-end-2">
+                    <img src="src/images/gallery-8.jpg" alt="band member">
+                </figure>
+                <figure class="sm:col-start-2 sm:col-end-3 sm:row-start-5 sm:row-end-7">
+                    <img src="src/images/gallery-9.jpg" alt="band member">
+                </figure>
+            </div>
+        </section>
+
+    </main>
+    <!-- ------------------------------------------------footer----------------------------------------------- -->
+
+    <footer class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-10"
+        style="background: linear-gradient(to top,rgba(10, 33, 78, 0.9),rgba(10,33,78,0.4)90%),url(src/images/footer.jpg); background-position: center; background-size:cover">
+        <h2
+            class="self-center text-center text-2xl uppercase font-black sm:text-4xl sm:font-medium relative after:absolute after:content-[''] after:h-3 after:w-full after:bg-primary-golden after:bottom-0.5 after:left-0 z-1 after:z-[-1] after:blur-sm px-1">
+            stay in touch</h2>
+        <div class="grid gap-5 sm:grid-cols-3 *:space-y-2 *:text-center *:border *:border-primary-golden *:p-6 *:backdrop-blur-md">
+            <div>
+                <h3 class="text-lg font-bold">Booking</h3>
+                <h5 class="uppercase text-lg">Jane Doe</h5>
+                <p class="underline decoration-primary-golden decoration-2">booking@tuneforge.com</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold">Press</h3>
+                <h5 class="uppercase text-lg">Jack Doe</h5>
+                <p class="underline decoration-primary-golden decoration-2">press@tuneforge.com</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold">Info</h3>
+                <h5 class="uppercase text-lg">Julianna Doe</h5>
+                <p class="underline decoration-primary-golden decoration-2">info@tuneforge.com</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ------------------------------------------------second footer----------------------------------------------- -->
+
+    <footer class="p-4 sm:p-8 md:p-12 lg:p-16 bg-primary-blue flex flex-col gap-y-8 border-t border-primary-golden/30">
+    <div class="flex flex-col items-center gap-y-6">
+        <a href="https://github.com/armanfdk" target="_blank" rel="noopener noreferrer" class="text-2xl font-bold text-primary-golden uppercase tracking-widest hover:text-white transition-colors duration-300">
+            Arman Fadakar
+        </a>
+        <p class="text-sm text-white/60 text-center max-w-md">
+            Front-End Developer | JavaScript & React
+        </p>
+
+        <ul class="flex items-center gap-x-5 sm:gap-x-8">
+            <li>
+                <a href="https://github.com/armanfdk" target="_blank" rel="noopener noreferrer" class="group relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 border border-primary-golden/40 rounded-full text-primary-golden transition-all duration-300 hover:bg-primary-golden hover:text-primary-blue hover:border-primary-golden hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(204,153,0,0.5)]">
+                    <i class="fa-brands fa-github text-lg sm:text-xl transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/arman-fadakar/" target="_blank" rel="noopener noreferrer" class="group relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 border border-primary-golden/40 rounded-full text-primary-golden transition-all duration-300 hover:bg-primary-golden hover:text-primary-blue hover:border-primary-golden hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(204,153,0,0.5)]">
+                    <i class="fa-brands fa-linkedin-in text-lg sm:text-xl transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/arman.fdk/" target="_blank" rel="noopener noreferrer" class="group relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 border border-primary-golden/40 rounded-full text-primary-golden transition-all duration-300 hover:bg-primary-golden hover:text-primary-blue hover:border-primary-golden hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(204,153,0,0.5)]">
+                    <i class="fa-brands fa-instagram text-lg sm:text-xl transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"></i>
+                </a>
+            </li>
+            <li>
+                <a href="mailto:armanfdk.dev@gmail.com" class="group relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 border border-primary-golden/40 rounded-full text-primary-golden transition-all duration-300 hover:bg-primary-golden hover:text-primary-blue hover:border-primary-golden hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(204,153,0,0.5)]">
+                    <i class="fa-solid fa-envelope text-lg sm:text-xl transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="border-t border-primary-golden/20 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/40">
+        <p>&copy; 2026 Arman Fadakar. All rights reserved.</p>
+        <p class="flex items-center gap-x-1">
+            Built with <i class="fa-solid fa-heart text-primary-golden animate-pulse"></i> and Tailwind CSS
+        </p>
+    </div>
+</footer>
+
+
+    <script src="src/js/index.js"></script>
+</body>
+
+</html>
