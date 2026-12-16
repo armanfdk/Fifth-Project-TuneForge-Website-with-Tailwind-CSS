@@ -12,12 +12,10 @@ A modern, fully responsive landing page for a fictional rock/metal band called *
 ## 🌐 Live Demo
 
 <p align="center">
-  <a href="YOUR_LIVE_LINK_HERE" target="_blank">
+  <a href="https://armanfdk.github.io/Fifth-Project-TuneForge-Website-with-Tailwind-CSS/" target="_blank">
     <img src="https://img.shields.io/badge/🚀_View_Live_Demo-0a214e?style=for-the-badge&logo=vercel&logoColor=cc9900&labelColor=cc9900" alt="Live Demo" />
   </a>
 </p>
-
-> **Note:** Replace `YOUR_LIVE_LINK_HERE` with your actual GitHub Pages URL (e.g., `https://armanfdk.github.io/TuneForge/`).
 
 ---
 
@@ -80,4 +78,4 @@ The layout is tested across all major breakpoints:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/armanfdk/TuneForge.git
+   git clone https://github.com/armanfdk/Fifth-Project-TuneForge-Website-with-Tailwind-CSS.git
