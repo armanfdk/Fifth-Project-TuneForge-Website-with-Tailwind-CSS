@@ -1,81 +1,56 @@
-# 🎸 TuneForge - Music Band Landing Page
+# 🎸 TuneForge — Music Band Landing Page
 
-A modern, fully responsive landing page for a fictional rock/metal band called **TuneForge**, built entirely with **Tailwind CSS** and vanilla **JavaScript**.
+A responsive landing page for a fictional rock/metal band, built with **Tailwind CSS** and vanilla **JavaScript**.
 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Responsive-Yes-brightgreen?style=for-the-badge)
-
----
 
 ## 🌐 Live Demo
 
 <p align="center">
   <a href="https://armanfdk.github.io/Fifth-Project-TuneForge-Website-with-Tailwind-CSS/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_View_Live_Demo-0a214e?style=for-the-badge&logo=vercel&logoColor=cc9900&labelColor=cc9900" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/🚀_View_Live_Demo-0a214e?style=for-the-badge&logo=vercel&logoColor=cc9900&labelColor=cc9900&style=flat-square" alt="Live Demo" />
   </a>
 </p>
 
----
+## 📖 About
 
-## 📖 About The Project
+A practice project to improve **Tailwind CSS**, responsive design, and layout skills.  
+It includes a mobile-first navigation, animated sections, album/tour showcases, and a custom footer.
 
-**TuneForge** is a personal practice project designed to sharpen my skills in **Tailwind CSS** and modern CSS techniques. The goal was to build a complete, production-ready landing page for a music band, featuring a bold dark-blue and golden color palette, smooth animations, and a fully responsive layout.
+## ✨ Highlights
 
-Instead of just following tutorials, I challenged myself to build every section from scratch—from the hero header with its animated background to the discography grid, tour listings, and a custom personal footer.
+- Fully responsive (`sm`, `md`, `lg`, `2xl`)
+- Mobile menu with toggle animation
+- Custom Tailwind theme (colors, animations)
+- Heavy use of **Flexbox** and **CSS Grid**
+- Animated hero and personal footer
+- Built with Tailwind CSS v4 + vanilla JS
 
----
+## 🛠️ Stack
 
-## ✨ Key Features
+- HTML5
+- Tailwind CSS v4
+- JavaScript
+- Font Awesome
+- Google Fonts (`Barlow Condensed`)
 
-- **Fully Responsive Design** — Carefully crafted breakpoints (`sm`, `md`, `lg`, `2xl`) ensure the page looks great on mobile, tablet, and desktop.
-- **Custom Tailwind Theme** — Extended the default theme with custom colors (`primary-blue`, `primary-golden`, `primary-slate`), custom animations (`spinRev`), and reusable component classes.
-- **Animated Hero Section** — A full-screen header with a gradient overlay, a glowing circular backdrop, and a subtle floating animation.
-- **Interactive Navigation** — A mobile hamburger menu that smoothly transforms into an "X" and slides the navigation into view.
-- **Latest Album Showcase** — A detailed album section with track listings, play/download buttons, and streaming platform icons.
-- **Discography Grid** — A responsive 4-column grid (collapsing to 2 on tablets and 1 on mobile) showcasing past albums.
-- **Tour & Pre-Sale Sections** — Ticket booking cards with VIP options and a pre-sale schedule.
-- **Masonry-style Gallery** — A CSS Grid-based image gallery with custom row/column spans for a dynamic layout.
-- **Custom Personal Footer** — A sleek, animated footer with social links (GitHub, LinkedIn, Instagram, Email) featuring hover effects and micro-interactions.
-- **Font Awesome Icons** — Integrated for crisp, scalable icons throughout the page.
+## 🎯 Purpose
 
----
+This project was built to practice **responsive layouts**, **Flexbox/Grid**, and **Tailwind custom theming** — not just watching tutorials, but building everything from scratch.
 
-## 🎨 Design Highlights
+## 👨‍💻 Author
 
-| Element | Description |
-|---------|-------------|
-| **Color Palette** | Deep navy blue (`#0a214e`) paired with rich golden (`#cc9900`) accents |
-| **Typography** | `Barlow Condensed` from Google Fonts for a bold, rock-inspired feel |
-| **Animations** | Hover lifts, glowing shadows, rotating icons, and a pulsing heart |
-| **Layout** | CSS Grid and Flexbox for complex, responsive section layouts |
+**Arman Fadakar**
 
----
+- GitHub: [@armanfdk](https://github.com/armanfdk)
+- LinkedIn: [arman-fadakar](https://www.linkedin.com/in/arman-fadakar/)
+- Instagram: [@arman.fdk](https://www.instagram.com/arman.fdk/)
+- Email: armanfdk.dev@gmail.com
 
-## 🛠️ Built With
+<div align="center">
 
-- **HTML5** — Semantic markup
-- **Tailwind CSS v4** — Utility-first styling with custom theme configuration
-- **Vanilla JavaScript** — Mobile menu toggle and interactive states
-- **Font Awesome** — Icon library
-- **Google Fonts** — Barlow Condensed typeface
+**Built with ❤️ and Tailwind CSS**
 
----
-
-## 📱 Responsive Breakpoints
-
-The layout is tested across all major breakpoints:
-
-- **Mobile** (`< 640px`) — Single-column layouts, full-screen mobile nav
-- **Tablet** (`sm: 640px+`) — Two-column grids, horizontal navigation
-- **Desktop** (`md: 768px+`, `lg: 1024px+`) — Multi-column grids, larger typography
-- **Large Screens** (`2xl: 1536px+`) — Centered container with max-width constraints
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/armanfdk/Fifth-Project-TuneForge-Website-with-Tailwind-CSS.git
+</div>
