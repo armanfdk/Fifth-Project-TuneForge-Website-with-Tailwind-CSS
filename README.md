@@ -10,7 +10,7 @@ A responsive landing page for a fictional rock/metal band, built with **Tailwind
 
 <p align="center">
   <a href="https://armanfdk.github.io/Fifth-Project-TuneForge-Website-with-Tailwind-CSS/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_View_Live_Demo-0a214e?style=for-the-badge&logo=vercel&logoColor=cc9900&labelColor=cc9900&style=flat-square" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/🚀_View_Live_Demo-0a214e?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=000000" alt="Live Demo" width="240" />
   </a>
 </p>
 
@@ -42,12 +42,20 @@ This project was built to practice **responsive layouts**, **Flexbox/Grid**, and
 
 ## 👨‍💻 Author
 
-**Arman Fadakar**
-
-- GitHub: [@armanfdk](https://github.com/armanfdk)
-- LinkedIn: [arman-fadakar](https://www.linkedin.com/in/arman-fadakar/)
-- Instagram: [@arman.fdk](https://www.instagram.com/arman.fdk/)
-- Email: armanfdk.dev@gmail.com
+<p align="center">
+  <a href="https://github.com/armanfdk" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-armanfdk-0a214e?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=000000" />
+  </a>
+  <a href="https://www.linkedin.com/in/arman-fadakar/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-arman--fadakar-0a214e?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=000000" />
+  </a>
+  <a href="https://www.instagram.com/arman.fdk/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@arman.fdk-0a214e?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=000000" />
+  </a>
+  <a href="mailto:armanfdk.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-armanfdk.dev@gmail.com-0a214e?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=000000" />
+  </a>
+</p>
 
 <div align="center">
 
